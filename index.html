@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iván Requena Puig · Desarrollador Full Stack</title>
+<meta name="description" content="Portfolio de Iván Requena Puig, desarrollador Full Stack en Valencia: webs, apps y videojuegos en el navegador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<script>tailwind={config:{corePlugins:{preflight:false}}}</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body class="is-loading">
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <h2 class="loader-name"><span>IVÁN</span><span>REQUENA</span><span>PUIG</span></h2>
+  <div class="loader-pct"><span id="pct">0</span>%</div>
+</div>
+
+<canvas id="trail"></canvas>
+<div id="cur"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 2l17 8-7.5 2.3L9.6 20z" fill="#ff2d20" stroke="#0d0d0d" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+
+<!-- NAV -->
+<nav id="nav" class="navbar navbar-expand-xl">
+  <div class="container-fluid px-4 px-lg-5">
+    <a class="navbar-brand logo" translate="no" href="#hero">IVÁN<i>.</i></a>
+    <button class="navbar-toggler nav-burger" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menú"><i class="bi bi-list fs-2"></i></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto nav-pill">
+        <li class="nav-item"><a class="nav-link" href="#about" data-en="About">Sobre mí</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services" data-en="Services">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience" data-en="Experience">Experiencia</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work" data-en="Work">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certs" data-en="Certificates">Certificados</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" data-en="Contact">Contacto</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2 nav-right">
+        <div class="seg" id="lang"><button type="button" id="globe" class="globe" aria-label="Idioma / Language" title="Idiomas"><i class="bi bi-globe2"></i></button><button class="on" data-l="es">ES</button><button data-l="en">EN</button></div>
+        <button id="theme" class="theme" aria-label="Tema"><i class="bi bi-sun-fill"></i><i class="bi bi-moon-fill"></i></button>
+        <a href="https://portfolioivanrequena1.netlify.app/" target="_blank" rel="noopener" class="btn-ghost sm" data-en="View Portfolio 2">Ver Portfolio 2 <i class="bi bi-arrow-up-right"></i></a>
+        <a href="#contact" class="btn-red" data-en="Hire me">Contrátame <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- HERO -->
+<section id="hero">
+  <div class="stage">
+    <h1 class="bgname" translate="no" aria-label="Iván Requena Puig"><span class="solid">IVÁN</span><span class="outline">REQUENA</span></h1>
+
+    <div class="ribbon r-red back"><div class="track" data-t="FULL STACK|LARAVEL|VUE 3|TAILWIND|BOOTSTRAP|THREE.JS|JAVASCRIPT"></div></div>
+    <div class="ribbon r-black back2"><div class="track" data-t="CODEA|CREA|ARREGLA|REPITE"></div></div>
+
+    <div class="photo" id="photo">
+      <img id="phA" src="assets/img/ivanIzquierda.png" alt="Iván Requena Puig">
+      <img id="phB" src="assets/img/ivanDerecha.png" alt="">
+      <img id="phC" class="sil" src="assets/img/ivanIzquierda.png" alt="">
+    </div>
+
+    <div class="ribbon r-black front"><div class="track rev" data-t="CODEA|CREA|ARREGLA|REPITE"></div></div>
+    <div class="ribbon r-red front2"><div class="track rev" data-t="PHP|PYTHON|POSTGRESQL|DOCKER|ASTRO|VIDEOJUEGOS|SEO"></div></div>
+
+    <div class="words" aria-hidden="true"><span class="w1">CODEA.</span><span class="w2">CREA.</span><span class="w3">REPITE.</span></div>
+
+    <div class="hero-left">
+      <p class="tag"><b class="dot-g"></b><span data-en="FULL STACK DEVELOPER · VALENCIA">DESARROLLADOR FULL STACK · VALENCIA</span></p>
+      <h2>FULL-STACK<br>WEB DEVELOPER</h2>
+      <p class="iam"><span data-en="I'm a">Soy un</span> <em id="rot">CODEADOR</em></p>
+    </div>
+    <div class="hero-right">
+      <p><i class="bi bi-geo-alt-fill"></i> Valencia, España</p>
+      <div class="soc">
+        <a href="https://github.com/IvanRequenaPuig/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/iván-requena-puig/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://wa.me/34654916176" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        <a href="mailto:ivanrequenapuig@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+    <div class="scroll-hint"><i class="bi bi-mouse"></i> <span data-en="SCROLL TO TURN">DESLIZA PARA GIRAR</span></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <div class="row g-0 stats-row">
+    <div class="col-12 col-md-4 stat"><div class="num"><span data-to="5">0</span><b>+</b></div><p data-en="YEARS OF EXPERIENCE">AÑOS DE EXPERIENCIA</p></div>
+    <div class="col-12 col-md-4 stat"><div class="num"><span data-to="50">0</span><b>+</b></div><p data-en="PROJECTS COMPLETED">PROYECTOS REALIZADOS</p></div>
+    <div class="col-12 col-md-4 stat"><div class="num"><span data-to="20">0</span><b>+</b></div><p data-en="HAPPY CLIENTS">CLIENTES CONTENTOS</p></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <p class="eyebrow"><i class="bi bi-person-fill"></i> <span data-en="ABOUT ME">SOBRE MÍ</span></p>
+  <h2 class="about-h" id="aboutH"></h2>
+  <div class="row mt-5 pt-lg-4 g-4 about-cols">
+    <div class="col-lg-5"><p data-en="I work with Laravel, Vue, Astro, Bootstrap and Tailwind, and I also build browser games from scratch — from a chess engine with its own AI to arcade shooters. I turn what each client needs into fast, clear products.">Trabajo con Laravel, Vue, Astro, Bootstrap y Tailwind, y también hago videojuegos para navegador desde cero: desde un ajedrez con motor e IA propios hasta shooters arcade. Convierto lo que necesita cada cliente en productos rápidos y claros.</p></div>
+    <div class="col-lg-5 offset-lg-1"><p data-en="Higher Technician in Web and Multiplatform App Development (DAW · DAM), with experience in testing and project management. Based in Valencia, open to full-time, remote and hybrid roles.">Técnico Superior en Desarrollo de Aplicaciones Web y Multiplataforma (DAW · DAM), con experiencia en pruebas y gestión de proyectos. Vivo en Valencia y estoy abierto a puestos presenciales, remotos e híbridos.</p></div>
+  </div>
+  <div class="d-flex flex-wrap gap-3 mt-5">
+    <a href="#contact" class="btn-red" data-en="Hire me">Contrátame <i class="bi bi-arrow-right"></i></a>
+    <a href="assets/cv-ivan-requena.pdf" download class="btn-ghost"><i class="bi bi-download"></i> CV (ES)</a>
+    <a href="assets/cv-ivan-requena-en.pdf" download class="btn-ghost"><i class="bi bi-download"></i> CV (EN)</a>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="sec px-0">
+  <div class="sec-pad"><p class="eyebrow"><i class="bi bi-code-slash"></i> SKILLS</p>
+  <h2 class="big" data-en="STACK I SHIP WITH">MI STACK DE CABECERA</h2></div>
+  <div class="skill-row"><div class="track" id="sk1"></div></div>
+  <div class="skill-row outline"><div class="track rev" id="sk2"></div></div>
+  <div class="sec-pad pt-5"><p class="eyebrow"><i class="bi bi-collection-fill"></i> <span data-en="FULL STACK LIBRARY">BIBLIOTECA STACK COMPLETA</span></p><div id="lib" translate="no"></div><div id="libMoreWrap" class="more-wrap"><div><div id="libMore" translate="no"></div></div></div><button id="libToggle" class="btn-ghost mt-2" type="button"></button></div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="sec">
+  <p class="eyebrow"><i class="bi bi-lightning-charge-fill"></i> <span data-en="SERVICES">SERVICIOS</span></p>
+  <h2 class="big" data-en="WHAT WE CAN BUILD">¿QUÉ PODEMOS CREAR?</h2>
+  <div class="row g-3" id="serv"></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="sec px-0">
+  <div class="sec-pad"><p class="eyebrow"><i class="bi bi-briefcase-fill"></i> <span data-en="EXPERIENCE">EXPERIENCIA</span></p>
+  <h2 class="big" data-en="5+ YEARS OF BUILDING">5+ AÑOS CONSTRUYENDO</h2></div>
+  <div class="exp" id="expRows"></div>
+  <div class="sec-pad pt-5"><p class="eyebrow"><i class="bi bi-mortarboard-fill"></i> <span data-en="EDUCATION">FORMACIÓN</span></p></div>
+  <div class="exp" id="eduRows"></div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="fly-stage">
+    <p class="eyebrow work-eb"><i class="bi bi-stack"></i> <span data-en="MY PROJECTS">MIS PROYECTOS</span> · <span id="pcount"></span></p>
+    <h2 class="work-h"><span data-en="WORK THAT">TRABAJO QUE</span> <em data-en="SELLS.">VENDE.</em></h2>
+    <div class="fly" id="fly"></div>
+    <div class="filters" id="filters"></div>
+    <p class="fly-hint"><i class="bi bi-mouse"></i> <span data-en="SCROLL TO FLY THROUGH · MOVE THE MOUSE · CLICK A PROJECT">DESLIZA PARA VOLAR · MUEVE EL RATÓN · PULSA UN PROYECTO</span></p>
+  </div>
+</section>
+
+<div class="ribbon r-red lets"><div class="track" data-t="HABLEMOS|DISPONIBLE PARA TRABAJAR|REMOTO|HÍBRIDO|VALENCIA Y ESPAÑA"></div></div>
+
+<!-- CLIENTS -->
+<section id="clients" class="sec px-0">
+  <div class="sec-pad"><p class="eyebrow"><i class="bi bi-buildings-fill"></i> <span data-en="CLIENTS & COLLABORATIONS">CLIENTES Y COLABORACIONES</span></p>
+  <h2 class="big" data-en="THEY TRUSTED ME">CONFIARON EN MÍ</h2></div>
+  <div class="logo-row"><div class="track" id="clogos" translate="no"></div></div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="sec">
+  <p class="eyebrow"><i class="bi bi-signpost-split-fill"></i> <span data-en="PROCESS">PROCESO</span></p>
+  <h2 class="big" data-en="HOW I WORK, STEP BY STEP">ASÍ TRABAJO, PASO A PASO</h2>
+  <div class="row g-3" id="steps"></div>
+  <p class="note" data-en="Estimated times for a typical project. I confirm a fixed deadline when we talk.">Plazos orientativos para un proyecto típico. Al hablar contigo cierro un plazo concreto.</p>
+</section>
+
+<!-- ARCADE -->
+<section id="arcade" class="sec">
+  <p class="eyebrow"><i class="bi bi-controller"></i> <span data-en="ARCADE ZONE">ZONA ARCADE</span></p>
+  <h2 class="big" data-en="PLAY MY WORK">JUEGA A MI TRABAJO</h2>
+  <div class="aw">
+    <div class="aw-bar"><span class="dots"><i></i><i></i><i></i></span><span class="aw-url" id="awUrl"></span>
+      <span class="aw-btns"><button type="button" id="awFs" aria-label="Pantalla completa"><i class="bi bi-arrows-fullscreen"></i></button><a id="awOpen" href="#" target="_blank" rel="noopener" aria-label="Abrir en pestaña nueva"><i class="bi bi-box-arrow-up-right"></i></a></span></div>
+    <div class="aw-tabs" id="awTabs" translate="no"></div>
+    <div class="aw-screen" id="awScreen"></div>
+    <p class="aw-hint" id="awHint"></p>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="sec">
+  <div class="row g-5">
+    <div class="col-lg-7"><p class="eyebrow"><i class="bi bi-stars"></i> <span data-en="SKILLS">APTITUDES</span></p><h2 class="big sm-big" data-en="HOW I WORK">CÓMO TRABAJO</h2><div id="chips" class="d-flex flex-wrap gap-2"></div></div>
+    <div class="col-lg-5"><p class="eyebrow"><i class="bi bi-translate"></i> <span data-en="LANGUAGES">IDIOMAS</span></p><h2 class="big sm-big" data-en="I SPEAK">HABLO</h2><div id="langs"></div></div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certs" class="sec">
+  <p class="eyebrow"><i class="bi bi-award-fill"></i> <span data-en="CERTIFICATIONS">CERTIFICACIONES</span></p>
+  <h2 class="big" data-en="PROOF, NOT PROMISES">CON DIPLOMA</h2>
+  <div class="row g-3" id="certList"></div>
+  <div id="certMoreWrap" class="more-wrap"><div><div class="row g-3 pt-3" id="certMore"></div></div></div>
+  <button id="certToggle" class="btn-ghost mt-4" type="button"></button>
+</section>
+
+<!-- TERMINAL -->
+<section id="terminal" class="sec">
+  <p class="eyebrow"><i class="bi bi-terminal-fill"></i> <span data-en="TERMINAL">TERMINAL</span></p>
+  <h2 class="big" data-en="ASK MY TERMINAL">PREGUNTA A MI TERMINAL</h2>
+  <div class="term" translate="no">
+    <div class="aw-bar"><span class="dots"><i></i><i></i><i></i></span><span class="aw-url">ivan@portfolio: ~</span><span></span></div>
+    <div class="t-out" id="tOut" aria-live="polite"></div>
+    <label class="t-line"><span class="t-p">ivan@portfolio:~$</span><input id="tIn" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal"></label>
+    <div class="t-chips" id="tChips"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="sec">
+  <p class="eyebrow"><i class="bi bi-question-circle-fill"></i> <span data-en="FAQ">PREGUNTAS FRECUENTES</span></p>
+  <h2 class="big" data-en="BEFORE YOU ASK">ANTES DE PREGUNTAR</h2>
+  <div id="faqList"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec">
+  <p class="eyebrow"><i class="bi bi-send-fill"></i> <span data-en="CONTACT">CONTACTO</span></p>
+  <h2 class="huge"><span data-en="LET'S BUILD">CONSTRUYAMOS</span><br><span data-en="SOMETHING">ALGO</span> <em>LOUD.</em></h2>
+  <div class="row g-5 mt-1">
+    <div class="col-lg-5"><ul class="clist">
+      <li><i class="bi bi-envelope-fill"></i><a href="mailto:ivanrequenapuig@gmail.com">ivanrequenapuig@gmail.com</a></li>
+      <li><i class="bi bi-whatsapp"></i><a href="https://wa.me/34654916176" target="_blank" rel="noopener">+34 654 916 176</a></li>
+      <li><i class="bi bi-geo-alt-fill"></i><span>Valencia, España</span></li>
+      <li><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/in/iván-requena-puig/" target="_blank" rel="noopener">iván-requena-puig</a></li>
+      <li><i class="bi bi-github"></i><a href="https://github.com/IvanRequenaPuig/" target="_blank" rel="noopener">IvanRequenaPuig</a></li>
+    </ul></div>
+    <div class="col-lg-7"><form id="form" novalidate>
+      <label data-en="NAME *">NOMBRE *</label><div class="fld"><i class="bi bi-person-fill"></i><input id="fn" placeholder="Tu nombre completo" required></div>
+      <label>EMAIL *</label><div class="fld"><i class="bi bi-at"></i><input id="fe" type="email" placeholder="tu@empresa.com" required></div>
+      <label data-en="PHONE (optional)">TELÉFONO (opcional)</label><div class="fld"><i class="bi bi-telephone-fill"></i><input id="fp" placeholder="+34 …"></div>
+      <label data-en="MESSAGE *">MENSAJE *</label><div class="fld ta"><i class="bi bi-chat-fill"></i><textarea id="fm" maxlength="1500" rows="4" placeholder="Cuéntame sobre tu proyecto…" required></textarea></div>
+      <div class="cnt"><span id="cnt">0</span>/1500</div>
+      <button class="send" type="submit"><span data-en="Send message">Enviar mensaje</span><b><i class="bi bi-send-fill"></i></b></button>
+      <p id="fmsg" class="fmsg" role="status"></p>
+    </form></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="play" id="play"><p class="play-h"><i class="bi bi-hand-index-thumb"></i> <span data-en="GRAB & THROW THE LETTERS">AGARRA Y LANZA LAS LETRAS</span></p></div>
+  <div class="foot">
+    <span>© 2026 Iván Requena Puig · <span data-en="Built with HTML, CSS, JS, Bootstrap, Tailwind, GSAP & Matter.js">Hecho con HTML, CSS, JS, Bootstrap, Tailwind, GSAP y Matter.js</span></span>
+    <span class="soc"><a href="https://github.com/IvanRequenaPuig/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a><a href="https://www.linkedin.com/in/iván-requena-puig/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a><a href="https://wa.me/34654916176" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a></span>
+    <span class="d-flex gap-3 align-items-center"><a href="https://portfolioivanrequena1.netlify.app/" target="_blank" rel="noopener" class="old" data-en="View Portfolio 2 ↗">Ver Portfolio 2 ↗</a><a href="#hero" class="top" data-en="Back to top">Volver arriba <i class="bi bi-arrow-up"></i></a></span>
+  </div>
+</footer>
+
+<!-- LANGUAGE PICKER -->
+<div id="langModal" aria-hidden="true" role="dialog" aria-label="Idioma">
+  <button class="lm-x" id="lmx" aria-label="Cerrar"><i class="bi bi-x-lg"></i></button>
+  <div class="lm-in">
+    <div class="lm-left"><p class="lm-eb"><i class="bi bi-globe2"></i> <span data-en="LANGUAGE">IDIOMA</span></p>
+      <h2 class="lm-h"><span data-en="CHOOSE">ELIGE</span><br><span data-en="YOUR">TU</span><br><span data-en="LANGUAGE.">IDIOMA.</span></h2>
+      <p class="lm-sub" data-en="Spanish and English are written by hand. The rest are translated automatically.">Español e inglés están escritos a mano. El resto se traducen automáticamente.</p></div>
+    <div class="lm-grid" id="lmGrid" translate="no"></div>
+  </div>
+</div>
+<div id="gt" class="notranslate" style="display:none"></div>
+
+<!-- PROJECT MODAL -->
+<div id="modal" aria-hidden="true"><div class="m-bg"></div>
+  <div class="m-panel" role="dialog" aria-modal="true">
+    <button class="m-x" id="mx" aria-label="Cerrar"><i class="bi bi-x-lg"></i></button>
+    <div class="m-grid">
+      <div class="m-media"><div class="m-main" id="mMain"></div><div class="m-th" id="mTh"></div></div>
+      <div class="m-info">
+        <p class="m-tag" id="mTag"></p><h3 id="mTitle"></h3><p class="m-d" id="mDesc"></p>
+        <ul class="m-f" id="mFeat"></ul>
+        <p class="m-lab">STACK</p><div id="mStack" class="d-flex flex-wrap gap-2"></div>
+        <div class="d-flex flex-wrap gap-2 mt-4" id="mBtns"></div>
+        <div class="m-nav"><button id="mPrev" aria-label="Anterior"><i class="bi bi-arrow-left"></i></button><b id="mCount"></b><button id="mNext" aria-label="Siguiente"><i class="bi bi-arrow-right"></i></button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script src="js/projects-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
